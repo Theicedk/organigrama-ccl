@@ -6,7 +6,9 @@ Organigrama interactivo autocontenido (HTML + SVG + fuentes y logotipos embebido
 
 - `organigrama-ccl.html`: Página completa y autocontenida del organigrama (39 pantallas: organigrama + 38 fichas). Detecta automáticamente cuando se carga dentro de un `<iframe>` para eliminar márgenes/bordes externos y sincronizar su altura con la página contenedora mediante `postMessage`.
 - `index.html`: Redirige a `organigrama-ccl.html` para que la URL raíz de GitHub Pages funcione directamente.
-- `insertar-en-ligup.html`: Bloque `<iframe>` + ajuste automático de altura listo para pegar en Ligup.
+- `organigrama-ccl-preview.png`: Vista previa en alta resolución (`1440×810`) del organigrama para mostrar dentro de Ligup cuando el editor filtra `<iframe>`, `<script>`, `<style>` y `<svg>`.
+- `insertar-en-ligup-basico.html`: Bloque en HTML básico (`<div>`, `<p>`, `<img>`, `<a>`) 100% compatible con el sanitizador del editor de páginas de Ligup.
+- `insertar-en-ligup.html`: Bloque `<iframe>` + ajuste automático de altura (para sitios o módulos que sí admitan `<iframe>`).
 - `organigrama-ccl-fragmento.html`: Variante sin `<html>/<head>/<body>` por si se desea incrustar HTML directo en la página.
 - `LEEME-insertar-en-Ligup.txt`: Guía rápida de integración en Ligup.
 
@@ -20,9 +22,31 @@ Organigrama interactivo autocontenido (HTML + SVG + fuentes y logotipos embebido
 
 ## Integración en Ligup
 
-### Opción A (recomendada): Bloque HTML con `<iframe>`
+### Opción recomendada (compatible con el filtro de Ligup): Vista previa + enlace al organigrama interactivo
 
-Copia y pega el contenido completo de `insertar-en-ligup.html` en un bloque de código HTML / Insertar código de la página en Ligup:
+El editor de páginas estándar de Ligup elimina al guardar las etiquetas `<iframe>`, `<script>`, `<style>` y `<svg>`. Para integrarlo de forma limpia sin que se borre, pega el contenido de `insertar-en-ligup-basico.html`:
+
+```html
+<div style="max-width:1100px;margin:0 auto;text-align:center;">
+  <p>Haz clic en el organigrama o en el botón inferior para abrir la versión interactiva con el detalle de cada área y cargo.</p>
+  <p>
+    <a href="https://theicedk.github.io/organigrama-ccl/organigrama-ccl.html" target="_blank" rel="noopener noreferrer" title="Abrir Organigrama Interactivo · Corporación Cultural de Lampa">
+      <img src="https://theicedk.github.io/organigrama-ccl/organigrama-ccl-preview.png" alt="Organigrama de la Corporación Cultural de Lampa" width="1100" style="width:100%;max-width:1100px;height:auto;border:1px solid #e0e0e0;border-radius:8px;display:block;margin:0 auto 16px;" />
+    </a>
+  </p>
+  <p>
+    <a href="https://theicedk.github.io/organigrama-ccl/organigrama-ccl.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;background-color:#4370b1;color:#ffffff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;">
+      Abrir Organigrama Interactivo
+    </a>
+  </p>
+</div>
+```
+
+> También puedes subir `organigrama-ccl-preview.png` directamente desde el botón de imagen del editor de Ligup y agregarle el enlace `https://theicedk.github.io/organigrama-ccl/organigrama-ccl.html`.
+
+### Alternativa si Ligup habilita `<iframe>` (vía soporte o bloque embebido)
+
+Copia y pega el contenido completo de `insertar-en-ligup.html`:
 
 ```html
 <div style="width:100%;max-width:1100px;margin:0 auto;">

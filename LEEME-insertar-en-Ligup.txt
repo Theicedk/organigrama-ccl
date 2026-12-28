@@ -6,8 +6,11 @@ Archivos entregados
 1. organigrama-ccl.html           → Sitio completo y autónomo (una sola página HTML).
 2. organigrama-ccl-fragmento.html → El mismo contenido sin la etiqueta <html>, para pegar
                                     directamente dentro de un bloque de código HTML.
-3. insertar-en-ligup.html         → Código <iframe> listo para insertar (ver Opción A).
-4. LEEME-insertar-en-Ligup.txt    → Este archivo.
+3. insertar-en-ligup-basico.html  → Bloque HTML básico (imagen + botón) compatible con el
+                                    filtro del editor de páginas de Ligup (RECOMENDADO).
+4. organigrama-ccl-preview.png    → Vista previa PNG (1440x810) del organigrama.
+5. insertar-en-ligup.html         → Código <iframe> listo para insertar si se habilita iframe.
+6. LEEME-insertar-en-Ligup.txt    → Este archivo.
 
 Los tres archivos HTML son autocontenidos: llevan las fuentes, los logotipos y los estilos
 embebidos. No dependen de internet ni de archivos externos.
