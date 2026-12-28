@@ -1,0 +1,62 @@
+ORGANIGRAMA CCL – SITIO HTML INTERACTIVO
+========================================
+
+Archivos entregados
+--------------------
+1. organigrama-ccl.html           → Sitio completo y autónomo (una sola página HTML).
+2. organigrama-ccl-fragmento.html → El mismo contenido sin la etiqueta <html>, para pegar
+                                    directamente dentro de un bloque de código HTML.
+3. insertar-en-ligup.html         → Código <iframe> listo para insertar (ver Opción A).
+4. LEEME-insertar-en-Ligup.txt    → Este archivo.
+
+Los tres archivos HTML son autocontenidos: llevan las fuentes, los logotipos y los estilos
+embebidos. No dependen de internet ni de archivos externos.
+
+
+Opción A (recomendada): iframe usando GitHub Pages
+--------------------------------------------------
+1. Active GitHub Pages en el repositorio Theicedk/organigrama-ccl
+   (Settings → Pages → Branch: main / root).
+   La URL pública quedará en:
+      https://theicedk.github.io/organigrama-ccl/organigrama-ccl.html
+2. El archivo "insertar-en-ligup.html" ya viene configurado con esa URL.
+3. En Ligup, edite la página donde quiere mostrar el organigrama, agregue un bloque de
+   tipo "HTML" / "Insertar código" y pegue el contenido completo de "insertar-en-ligup.html".
+4. El iframe se ajusta solo a la altura del contenido (el organigrama le comunica su
+   altura automáticamente y elimina bordes/márgenes externos al detectarse embebido).
+   Si Ligup elimina etiquetas <script>, el iframe mantiene desplazamiento de respaldo
+   para no recortar contenido en celulares.
+
+
+Opción B: HTML insertado directamente en la página
+--------------------------------------------------
+Si el editor de Ligup acepta código HTML personalizado en el cuerpo de la página
+(etiquetas <style> y <script> incluidas), abra "organigrama-ccl-fragmento.html",
+copie todo su contenido y péguelo en el bloque HTML.
+Todo está identificado con el prefijo #ccl-organigrama, por lo que sus estilos no
+interfieren con la plantilla de Ligup. Pruebe primero en una página de prueba.
+
+
+Qué incluye
+-----------
+- 39 pantallas iguales al PDF: el organigrama (página 1) y las 38 fichas.
+- Navegación igual al PDF: al hacer clic en un recuadro del organigrama se abre su ficha;
+   "Volver" regresa al organigrama; "<< 1 - 2 >>" cambia de página (mitad izquierda =
+   página anterior, mitad derecha = página siguiente).
+- Flechas ← → al pie de cada página: avanzar y retroceder en el mismo orden del PDF.
+   El organigrama solo tiene la flecha → (abajo a la derecha) y la última ficha solo la ←.
+- Teclado: flechas izquierda/derecha cambian de página, Inicio o Esc vuelve al organigrama.
+- Diseño adaptable: en celulares las fichas se muestran en columna con un índice.
+- Funciona sin JavaScript para la navegación básica (solo enlaces); JavaScript añade
+   teclado, lectura en voz alta de los cambios y el ajuste de altura del iframe.
+- Requiere un navegador moderno (Chrome, Edge, Firefox o Safari actualizados).
+
+
+Limitaciones conocidas
+----------------------
+- Ligup no publica documentación sobre su mecanismo de inserción de HTML; por eso se
+  entregan las dos variantes (iframe y fragmento). Si Ligup no admite <script> o <style>
+  en sus bloques, use la Opción A.
+- El texto de 5 de las 216 viñetas puede partir una palabra hacia la línea anterior o
+  siguiente respecto al PDF. El contenido textual es idéntico.
+- "Arial" se reemplaza por una fuente de métricas idénticas (no se puede redistribuir Arial).
